@@ -1,8 +1,6 @@
 
 # Volatility Waves + Monte Carlo Paths
 
-## Creator/Dev: tubakhxn
-
 ## What is this project about?
 This Python project simulates a stochastic volatility model and visualizes it with animated 3D surfaces and multiple Monte Carlo price paths. It demonstrates:
 - Evolving volatility surfaces with shocks and clustered events
