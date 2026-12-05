@@ -1,36 +1,38 @@
+# Volatility Waves × Monte Carlo Paths
 
-# Volatility Waves + Monte Carlo Paths
+![Python](https://img.shields.io/badge/python-3.8%2B-blue) ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 
-## What is this project about?
-This Python project simulates a stochastic volatility model and visualizes it with animated 3D surfaces and multiple Monte Carlo price paths. It demonstrates:
-- Evolving volatility surfaces with shocks and clustered events
-- 30 animated Monte Carlo price paths
-- Volatility spikes that create ripples and change path slopes
-- Rotating 3D camera and strong color gradients
-- Smooth animation for 400+ frames
+A stochastic-volatility simulation with two animated panels side by side. One is an evolving 3D volatility surface with clustered shocks. The other shows 30 Monte Carlo price paths whose drift and dispersion react to those shocks.
 
-## How to fork
-1. Click the "Fork" button at the top right of the GitHub repository page.
-2. Clone your forked repository to your local machine:
-    ```
-    git clone https://github.com/YOUR-USERNAME/Volatility-Waves-Monte-Carlo-Paths.git
-    ```
-3. Install Python 3.7+ if not already installed.
-4. Run the simulation:
-    ```
-    python main.py
-    ```
-    Dependencies are installed automatically on first run.
+## What it shows
 
-## Project Structure
-- `main.py` — Entry point, handles setup and animation
-- `stochastic_model.py` — Volatility surface and shock generation
-- `monte_carlo.py` — Monte Carlo price path simulation
-- `surface_renderer.py` — Visualization and animation logic
+- **Volatility surface** that evolves over time, with clustered shock events that ripple across it
+- **30 Monte Carlo price paths** whose slopes change as volatility spikes
+- Rotating 3D camera, 400+ frame animation
 
-## Output
-A Python window will display two animated panels:
-- **Left:** 3D volatility surface
-- **Right:** Monte Carlo price paths
+## Quick start
 
-Enjoy exploring stochastic volatility dynamics!
+```bash
+git clone https://github.com/kartikeykhanna/volatility-waves-monte-carlo.git
+cd volatility-waves-monte-carlo
+python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+python main.py
+```
+
+## Project structure
+
+| File | Role |
+|---|---|
+| `stochastic_model.py` | Volatility surface and shock generation |
+| `monte_carlo.py` | Monte Carlo price-path simulation |
+| `surface_renderer.py` | Matplotlib 3D rendering and animation |
+| `main.py` | Entry point |
+
+## Tech stack
+
+Python · NumPy · Matplotlib
+
+## License
+
+[MIT](LICENSE)
